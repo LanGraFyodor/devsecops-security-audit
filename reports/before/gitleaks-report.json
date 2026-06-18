@@ -1,0 +1,42 @@
+[
+ {
+  "RuleID": "github-pat",
+  "Description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+  "StartLine": 10,
+  "EndLine": 10,
+  "StartColumn": 24,
+  "EndColumn": 63,
+  "Match": "REDACTED",
+  "Secret": "REDACTED",
+  "File": "/repo/src/main/resources/application.properties",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 5.171928,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "/repo/src/main/resources/application.properties:github-pat:10"
+ },
+ {
+  "RuleID": "github-pat",
+  "Description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+  "StartLine": 10,
+  "EndLine": 10,
+  "StartColumn": 24,
+  "EndColumn": 63,
+  "Match": "REDACTED",
+  "Secret": "REDACTED",
+  "File": "/repo/target/classes/application.properties",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 5.171928,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "/repo/target/classes/application.properties:github-pat:10"
+ }
+]

@@ -1,0 +1,16 @@
+OWASP ZAP baseline scan target: http://host.docker.internal:8080/
+Date: 2026-06-18
+
+Routes observed in the application runtime log during the final ZAP spider:
+
+GET /
+GET /api/hello
+GET /api/users?name=Alice
+GET /api/files?name=public.txt
+GET /api/hash?value=test
+GET /robots.txt
+GET /sitemap.xml
+
+Thus all four public API routes were reached by the DAST crawl.
+Final result: 0 High, 0 Medium, 0 Low; 1 Informational
+("Non-Storable Content" caused by the intentional Cache-Control: no-store header).
